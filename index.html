@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Bhai ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI",sans-serif;
+    background:linear-gradient(135deg,#fff5f7,#ffe4ec,#f9c5d5);
+    color:#43252d;
+    overflow-x:hidden;
+}
+
+/* Floating hearts */
+
+.heart{
+    position:fixed;
+    bottom:-30px;
+    font-size:22px;
+    color:#e75480;
+    opacity:.5;
+    animation:float 8s linear infinite;
+    z-index:0;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    20%{
+        opacity:.6;
+    }
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Main container */
+
+.container{
+    max-width:720px;
+    margin:auto;
+    padding:25px 18px 60px;
+    position:relative;
+    z-index:2;
+}
+
+/* Opening */
+
+.screen{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.big-heart{
+    font-size:75px;
+    animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.12);
+    }
+}
+
+h1{
+    font-size:44px;
+    color:#c2185b;
+    margin:15px 0;
+}
+
+.subtitle{
+    font-size:18px;
+    line-height:1.8;
+    max-width:600px;
+}
+
+button{
+    border:none;
+    background:#c2185b;
+    color:white;
+    padding:14px 26px;
+    border-radius:30px;
+    font-size:16px;
+    margin-top:25px;
+    cursor:pointer;
+    box-shadow:0 7px 20px rgba(194,24,91,.25);
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.07);
+}
+
+/* Cards */
+
+.card{
+    background:rgba(255,255,255,.78);
+    backdrop-filter:blur(12px);
+    border-radius:28px;
+    padding:30px 24px;
+    margin:25px 0;
+    box-shadow:0 12px 35px rgba(100,30,50,.12);
+    text-align:center;
+}
+
+.card h2{
+    color:#b01854;
+    margin-bottom:18px;
+    font-size:25px;
+}
+
+.card p{
+    font-size:17px;
+    line-height:1.9;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Memories */
+
+.memory{
+    background:#fff8fa;
+    padding:18px;
+    border-radius:18px;
+    margin:13px 0;
+    text-align:left;
+    font-size:16px;
+    line-height:1.6;
+}
+
+.memory span{
+    font-size:24px;
+    margin-right:8px;
+}
+
+/* Typing */
+
+.typing{
+    font-size:19px;
+    line-height:1.9;
+    min-height:110px;
+}
+
+/* Letter */
+
+.letter{
+    background:#fff7fa;
+    border-radius:20px;
+    padding:22px;
+    margin-top:20px;
+    text-align:left;
+    animation:appear .7s ease;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+#message,
+#answer{
+    margin-top:20px;
+    color:#b01854;
+    font-weight:600;
+    font-size:18px;
+}
+
+.final{
+    text-align:center;
+    padding:70px 10px 40px;
+}
+
+.final h2{
+    font-size:38px;
+    color:#c2185b;
+    margin:15px 0;
+}
+
+.small{
+    margin-top:25px;
+    opacity:.65;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- Floating hearts -->
+
+<div class="heart" style="left:5%;animation-delay:0s;">♥</div>
+<div class="heart" style="left:18%;animation-delay:2s;">♡</div>
+<div class="heart" style="left:35%;animation-delay:4s;">♥</div>
+<div class="heart" style="left:52%;animation-delay:1s;">♡</div>
+<div class="heart" style="left:70%;animation-delay:3s;">♥</div>
+<div class="heart" style="left:88%;animation-delay:5s;">♡</div>
+
+
+<div class="container">
+
+<!-- OPENING -->
+
+<section class="screen">
+
+<div class="big-heart">❤️</div>
+
+<h1>For My Bhai</h1>
+
+<p class="subtitle">
+
+The person who annoys me the most,
+<br>
+takes care of me the most,
+<br>
+and somehow became the person I miss the most.
+
+</p>
+
+<button onclick="openPage()">
+Open this, Bhai 🫂
+</button>
+
+</section>
+
+
+<div id="main" class="hidden">
+
+
+<!-- INTRO -->
+
+<div class="card">
+
+<h2>Okay... I miss you. 🥺</h2>
+
+<div class="typing" id="typing"></div>
+
+</div>
+
+
+<!-- RUBI TEASING -->
+
+<div class="card">
+
+<h2>And then there was... Rubi. 😂</h2>
+
+<p>
+
+One thing I definitely can't forget...
+
+<br><br>
+
+You teasing me by taking
+<b>Rubi's name</b>. 😭😂
+
+<br><br>
+
+You knew exactly how much it would annoy me,
+and that's probably why you did it every single time.
+
+<br><br>
+
+You'd mention <b>Rubi</b> just to get a reaction out of me,
+and I'd immediately start shouting at you. 😭
+
+<br><br>
+
+And you'd just laugh and keep going...
+
+😂❤️
+
+<br><br>
+
+I hated it then.
+
+<br><br>
+
+<b>But weirdly, I miss even that now.</b> 🥺
+
+</p>
+
+</div>
+
+
+<!-- OUR DYNAMIC -->
+
+<div class="card">
+
+<h2>Our very serious relationship 😂</h2>
+
+<div class="memory">
+<span>😂</span>
+You: bringing up <b>Rubi</b> just to annoy me.
+</div>
+
+<div class="memory">
+<span>😤</span>
+Me: immediately getting annoyed and shouting at you.
+</div>
+
+<div class="memory">
+<span>😭</span>
+You: absolutely refusing to stop.
+</div>
+
+<div class="memory">
+<span>🤦‍♀️</span>
+Me: wondering why I even have a brother like you.
+</div>
+
+<div class="memory">
+<span>❤️</span>
+And somehow, five minutes later, we're completely normal again.
+</div>
+
+<p style="margin-top:20px;">
+
+That's literally us.
+
+<br><br>
+
+Annoying each other,
+arguing over the smallest things,
+and still caring about each other more than we say.
+
+</p>
+
+</div>
+
+
+<!-- WATER -->
+
+<div class="card">
+
+<h2>But there is one thing I really miss... 💧</h2>
+
+<p>
+
+You giving me water.
+
+<br><br>
+
+It sounds like such a tiny thing,
+but when you're not here,
+even these little things feel so big.
+
+<br><br>
+
+I didn't realize how much I would miss
+these ordinary moments.
+
+</p>
+
+<button onclick="water()">
+Press for your water duty 💧
+</button>
+
+<div id="message"></div>
+
+</div>
+
+
+<!-- CARE -->
+
+<div class="card">
+
+<h2>You were actually my caretaker. 🥹</h2>
+
+<p>
+
+You annoyed me.
+
+<br>
+
+You teased me with Rubi's name.
+
+<br>
+
+You made me angry.
+
+<br>
+
+And yes...
+
+I shouted at you A LOT. 😂
+
+<br><br>
+
+But behind all of that,
+you were always caring for me
+in your own way.
+
+<br><br>
+
+You noticed little things.
+You helped me.
+You looked after me.
+
+<br><br>
+
+And I don't think I say it enough...
+
+<br><br>
+
+<b>But I really appreciate you.</b> ❤️
+
+</p>
+
+</div>
+
+
+<!-- SECRET LETTER -->
+
+<div class="card">
+
+<h2>I wrote something I don't usually say... 💌</h2>
+
+<button onclick="letter()">
+Open my little letter
+</button>
+
+<div id="letter" class="letter hidden">
+
+<p>
+
+Dear Bhai,
+
+<br><br>
+
+I don't know why I'm this emotional tonight,
+but I really miss you.
+
+<br><br>
+
+You just came home,
+and now you've already gone back to work,
+and somehow the house feels a little different without you.
+
+<br><br>
+
+I miss the random conversations.
+
+<br>
+
+I miss you annoying me.
+
+<br>
+
+I miss you bringing up <b>Rubi's name</b>
+just because you knew I'd get annoyed. 😂
+
+<br>
+
+I miss shouting at you because you wouldn't stop.
+
+<br>
+
+I even miss the stupid little things
+I never thought I would miss.
+
+<br><br>
+
+Like you giving me water.
+
+💧🥺
+
+<br><br>
+
+Maybe I don't always express it properly,
+but your presence means a lot to me.
+
+<br><br>
+
+You're not just my brother.
+
+<br>
+
+You're one of those people
+whose absence I actually feel.
+
+<br><br>
+
+So...
+
+<br><br>
+
+<b>I miss you more than I want to admit.</b>
+
+<br><br>
+
+Come home soon, okay?
+
+<br><br>
+
+And yes...
+
+<br>
+
+I'll still shout at you when you mention Rubi. 😂❤️
+
+<br><br>
+
+<b>Love you, Bhai. 🫂❤️</b>
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- QUESTION -->
+
+<div class="card">
+
+<h2>One last question... 👀</h2>
+
+<p>
+
+When are you coming home?
+
+</p>
+
+<button onclick="answer()">
+Soon? 🥺
+</button>
+
+<div id="answer"></div>
+
+</div>
+
+
+<!-- FINAL -->
+
+<div class="final">
+
+<div class="big-heart">🫂</div>
+
+<h2>I Miss You, Bhai.</h2>
+
+<p class="subtitle">
+
+The house is a little quieter without you.
+
+<br><br>
+
+So come home soon...
+
+<br><br>
+
+because someone here is missing
+her annoying,
+caring,
+Rubi-teasing,
+water-giving brother. 😂❤️
+
+</p>
+
+<p class="small">
+
+Made with love by your annoying little sister. 🤍
+
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<script>
+
+/* Open page */
+
+function openPage(){
+
+    document.getElementById("main").classList.remove("hidden");
+
+    window.scrollTo({
+        top:window.innerHeight,
+        behavior:"smooth"
+    });
+
+    typing();
+
+}
+
+
+/* Typing effect */
+
+let text =
+"You're probably busy at work right now, but I just wanted you to know that I miss you. More than I expected. The house feels different when you're not here... and yes, I even miss your annoying Rubi teasing. 🥺❤️";
+
+let i=0;
+
+function typing(){
+
+    let box=document.getElementById("typing");
+
+    function write(){
+
+        if(i<text.length){
+
+            box.innerHTML += text.charAt(i);
+
+            i++;
+
+            setTimeout(write,35);
+
+        }
+
+    }
+
+    write();
+
+}
+
+
+/* Water button */
+
+function water(){
+
+    let messages=[
+
+        "💧 Water delivered! Your brother's duty has officially been missed. 😂❤️",
+
+        "You need water? Sorry, Bhai isn't here. 😭😂",
+
+        "Emergency! The house is missing its personal water supplier. 💧🥺",
+
+        "I need water... but apparently my water supplier is at work. 😂💧",
+
+        "Fine, I'll get my own water. But I still miss you. 🥺❤️"
+
+    ];
+
+    let random =
+    messages[Math.floor(Math.random()*messages.length)];
+
+    document.getElementById("message").innerHTML = random;
+
+}
+
+
+/* Letter */
+
+function letter(){
+
+    document.getElementById("letter")
+    .classList.remove("hidden");
+
+}
+
+
+/* Final answer */
+
+function answer(){
+
+    document.getElementById("answer").innerHTML =
+    "Yes. Very soon. Because your sister is officially missing you too much now. 🥺🫂❤️";
+
+}
+
+</script>
+
+</body>
+</html>
